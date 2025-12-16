@@ -129,3 +129,4 @@ C:\MyProject\WeatherForecastApp\WeatherForecastApp\obj\Debug\net8.0\Avalonia\ref
 C:\MyProject\WeatherForecastApp\WeatherForecastApp\obj\Debug\net8.0\Avalonia\original.dll
 C:\MyProject\WeatherForecastApp\WeatherForecastApp\obj\Debug\net8.0\Avalonia\original.pdb
 C:\MyProject\WeatherForecastApp\WeatherForecastApp\obj\Debug\net8.0\Avalonia\original.ref.dll
+C:\MyProject\WeatherForecastApp\WeatherForecastApp\obj\Debug\net8.0\WeatherForecastApp.sourcelink.json
